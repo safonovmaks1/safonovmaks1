@@ -9,9 +9,14 @@ I build web and desktop applications with a focus on maintainable architecture, 
 ## Featured Projects
 
 ### [TSpaced App](https://github.com/safonovmaks1/tspaced-app)
-A web portfolio for an interior design practice, with a responsive interface and project gallery.
+A full-stack portfolio and content platform with a React/Vite frontend, Express API, MongoDB, authentication, and contact workflows.
 
-**Stack:** React, Vite, Redux, SCSS.
+**Stack:** React, Vite, Redux, SCSS, Node.js, Express, MongoDB.
+
+### [OBLACKO RAI — Storefront UI](https://github.com/safonovmaks1/OblakoRau)
+A multi-page fashion storefront interface prototype covering catalog, product, cart, checkout, account, and informational screens.
+
+**Stack:** HTML, SCSS, JavaScript, Gulp, Webpack, Babel.
 
 ## Product in Development
 
@@ -56,9 +61,14 @@ A web portfolio for an interior design practice, with a responsive interface and
 ### Избранные проекты
 
 #### [TSpaced App](https://github.com/safonovmaks1/tspaced-app)
-Веб-портфолио для дизайн-студии интерьеров с адаптивным интерфейсом и галереей проектов.
+Full-stack веб-приложение с портфолио, публикациями, контактными сценариями и пользовательскими разделами. Frontend на React/Vite, backend на Express и MongoDB.
 
-**Стек:** React, Vite, Redux, SCSS.
+**Стек:** React, Vite, Redux, SCSS, Node.js, Express, MongoDB.
+
+#### [OBLACKO RAI — Storefront UI](https://github.com/safonovmaks1/OblakoRau)
+Многостраничный прототип интерфейса интернет-магазина одежды: каталог, карточки товаров, корзина, оформление заказа, профиль и информационные страницы.
+
+**Стек:** HTML, SCSS, JavaScript, Gulp, Webpack, Babel.
 
 ### Продукт в разработке
 
