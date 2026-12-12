@@ -13,11 +13,6 @@ A web portfolio for an interior design practice, with a responsive interface and
 
 **Stack:** React, Vite, Redux, SCSS.
 
-### [Friendly Frontend Starter](https://github.com/safonovmaks1/friendly-frontend-starter)
-A documented starter for building frontend projects with a modern development toolchain.
-
-**Stack:** Minista, JSX, Vite, SCSS, PostCSS, ESLint, Stylelint, Prettier.
-
 ## Product in Development
 
 **RIGCUE** — a private software product in development for professional Ableton Live playback workflows.
@@ -64,11 +59,6 @@ A documented starter for building frontend projects with a modern development to
 Веб-портфолио для дизайн-студии интерьеров с адаптивным интерфейсом и галереей проектов.
 
 **Стек:** React, Vite, Redux, SCSS.
-
-#### [Friendly Frontend Starter](https://github.com/safonovmaks1/friendly-frontend-starter)
-Документированный стартовый шаблон для frontend-проектов с современным набором инструментов разработки.
-
-**Стек:** Minista, JSX, Vite, SCSS, PostCSS, ESLint, Stylelint, Prettier.
 
 ### Продукт в разработке
 
