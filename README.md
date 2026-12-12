@@ -1,61 +1,100 @@
-# 🌱 В настоящее время работаю над этим профилем
+# Maksim Safonov
 
-# Привет, я Максим Сафонов 👨💻  
-[![Telegram](https://img.shields.io/badge/-Telegram-0088CC?style=flat&logo=telegram)](https://t.me/MaksSafonov)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](https://github.com/safonovmaks1)
+**Software Developer | Frontend & Desktop Applications**
 
-**Фронтенд-разработчик** из Санкт-Петербурга   
-🚀 Создаю современные веб-приложения  
-🎯 Стремлюсь к идеальному коду и UX   
-🚀 Пишу чистый и эффективный код   
-🎨 Создаю адаптивные и современные интерфейсы  
+I build web and desktop applications with a focus on maintainable architecture, reliable behavior, and clear user experience. My work combines frontend engineering, application state management, and desktop software development.
 
----
+**Based in Saint Petersburg, Russia.**
 
-### 🛠️ Технологический стек
-**Основные:**  
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux" width="400">
+## Featured Projects
 
-**Инструменты:**  
-<img src="https://skillicons.dev/icons?i=vite,gulp,git,figma,sass,nodejs,mongodb" width="400">
+### [TSpaced App](https://github.com/safonovmaks1/tspaced-app)
+A web portfolio for an interior design practice, with a responsive interface and project gallery.
 
----
+**Stack:** React, Vite, Redux, SCSS.
 
-### 📁 Последние проекты
-| Проект | Описание | Технологии | Демо | Статус |
-|--------|----------|------------|------|--------|
-| [E-commerce](https://github.com/...) | Интернет-магазин с адаптивным дизайном | React, Redux Toolkit, SCSS | [Live Demo](https://...) | 🚧 В разработке |
-| [Task Manager](https://github.com/...) | Приложение для управления задачами | TypeScript, Firebase, MUI | [Preview](https://...) | ✅ Завершен |
-| [Landing Page](https://github.com/...) | Промо-сайт для стартапа | GSAP, Webpack, Three.js | [Смотреть](https://...) | 🚧 В разработке |
+### [Friendly Frontend Starter](https://github.com/safonovmaks1/friendly-frontend-starter)
+A documented starter for building frontend projects with a modern development toolchain.
 
----
+**Stack:** Minista, JSX, Vite, SCSS, PostCSS, ESLint, Stylelint, Prettier.
 
-### 📊 Активность разработки
-<table>
-  <tr>
-    <td>
-      <h3 align="center">GitHub Stats</h3>
-      <img src="https://github-readme-stats.vercel.app/api?username=safonovmaks1&show_icons=true&theme=radical&hide=contribs&count_private=true" />
-    </td>
-    <td>
-      <h3 align="center">Top Languages</h3>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=safonovmaks1&layout=compact&theme=radical&exclude_repo=repo1,repo2" />
-    </td>
-  </tr>
-</table>
+## Product in Development
 
----
+**RIGCUE** — a private software product in development for professional Ableton Live playback workflows.
 
-### 📬 Контакты
-- 💌 **Email:** [safonovmaks1@yandex.ru](mailto:safonovmaks1@yandex.ru)
-- 📱 **Telegram:** [@MaksSafonov](https://t.me/MaksSafonov)
+**Stack:** Electron, React, TypeScript.
 
+## Technologies
+
+- **Languages:** JavaScript, TypeScript, HTML5, CSS3
+- **Frontend:** React, Redux Toolkit, Vite, SCSS
+- **Desktop:** Electron
+- **Backend & tooling:** Node.js, Git, npm
+- **Quality:** Vitest, ESLint, Stylelint, Prettier
+
+## Areas of Interest
+
+- Frontend and desktop application architecture
+- State management and application workflows
+- Reliable software for live and production environments
+- Testing, maintainability, and UI engineering
+
+## Contact
+
+- **Telegram:** [@MaksSafonov](https://t.me/MaksSafonov)
+- **Email:** [safonovmaks1@yandex.ru](mailto:safonovmaks1@yandex.ru)
+- **GitHub:** [@safonovmaks1](https://github.com/safonovmaks1)
 
 ---
 
-### 🎯 Цели на ближайшее время
-- [ ] Создать open-source проект
+<details>
+<summary>Русская версия</summary>
 
----
+## Максим Сафонов
 
-[![Visitors](https://komarev.com/ghpvc/?username=safonovmaks1&color=2ecc71)](https://github.com/safonovmaks1)
+**Разработчик ПО | Frontend и Desktop-приложения**
+
+Разрабатываю веб- и desktop-приложения с акцентом на поддерживаемую архитектуру, надёжную работу и понятный пользовательский интерфейс. Работаю с frontend-разработкой, управлением состоянием приложений и созданием desktop-программ.
+
+**Местоположение: Санкт-Петербург, Россия.**
+
+### Избранные проекты
+
+#### [TSpaced App](https://github.com/safonovmaks1/tspaced-app)
+Веб-портфолио для дизайн-студии интерьеров с адаптивным интерфейсом и галереей проектов.
+
+**Стек:** React, Vite, Redux, SCSS.
+
+#### [Friendly Frontend Starter](https://github.com/safonovmaks1/friendly-frontend-starter)
+Документированный стартовый шаблон для frontend-проектов с современным набором инструментов разработки.
+
+**Стек:** Minista, JSX, Vite, SCSS, PostCSS, ESLint, Stylelint, Prettier.
+
+### Продукт в разработке
+
+**RIGCUE** — закрытый программный продукт в разработке для профессиональной работы с playback-системами на базе Ableton Live.
+
+**Стек:** Electron, React, TypeScript.
+
+### Технологии
+
+- **Языки:** JavaScript, TypeScript, HTML5, CSS3
+- **Frontend:** React, Redux Toolkit, Vite, SCSS
+- **Desktop:** Electron
+- **Backend и инструменты:** Node.js, Git, npm
+- **Контроль качества:** Vitest, ESLint, Stylelint, Prettier
+
+### Профессиональные интересы
+
+- Архитектура frontend- и desktop-приложений
+- Управление состоянием и логика приложений
+- Надёжное ПО для live- и production-среды
+- Тестирование, поддерживаемость и UI engineering
+
+### Контакты
+
+- **Telegram:** [@MaksSafonov](https://t.me/MaksSafonov)
+- **Email:** [safonovmaks1@yandex.ru](mailto:safonovmaks1@yandex.ru)
+- **GitHub:** [@safonovmaks1](https://github.com/safonovmaks1)
+
+</details>
